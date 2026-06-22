@@ -1,0 +1,12 @@
+# Keep non-essential files out of the distributed package.
+/.github          export-ignore
+/tests            export-ignore
+/.editorconfig    export-ignore
+/.gitattributes   export-ignore
+/.gitignore       export-ignore
+/phpunit.xml      export-ignore
+/pint.json        export-ignore
+/CHANGELOG.md     export-ignore
+
+# Normalise line endings.
+* text=auto eol=lf
